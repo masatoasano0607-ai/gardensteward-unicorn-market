@@ -2,10 +2,12 @@ name: Unicorn market
 on:
   workflow_dispatch:
   schedule:
-    # Friday 17:17 and 18:17 JST; margin before 19:30, not an SLA.
-    - cron: '17 8,9 * * 5'
-    # Final backup: Friday 19:07 JST, with margin for collection/deployment.
-    - cron: '7 10 * * 5'
+    # Friday 05:17, 07:37 and 09:47 JST: buffer for observed scheduler delays.
+    - cron: '17 20 * * 4'
+    - cron: '37 22 * * 4'
+    - cron: '47 0 * * 5'
+    # Friday 18:17 JST: additional freshness attempt (not an SLA).
+    - cron: '17 9 * * 5'
 permissions:
   contents: read
 concurrency:
