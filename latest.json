@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "world": "Unicorn",
   "worldId": 30,
-  "startedAt": "2026-12-18T01:41:38.087096+00:00",
-  "fetchedAt": "2026-12-18T01:41:39.579123+00:00",
-  "fetchedAtJst": "2026-12-18T10:41:39.579123+09:00",
+  "startedAt": "2026-12-18T05:58:35.7496643+00:00",
+  "fetchedAt": "2026-12-18T05:58:37.7775744+00:00",
+  "fetchedAtJst": "2026-12-18T14:58:37.7775744+09:00",
   "status": "fetched",
   "worldVerified": true,
   "feePercent": 5,
   "errors": [],
   "attempts": [
     {
-      "at": "2026-12-18T01:41:38.3907878+00:00",
+      "at": "2026-12-18T05:58:36.2067339+00:00",
       "attempt": 1,
       "items": [
         8,
@@ -81,13 +81,43 @@
       "source": "https://universalis.app/market/8",
       "quote": {
         "Item": 8,
-        "UploadMs": 1797546223836,
-        "Minimum": 44,
+        "UploadMs": 1797568885605,
+        "Minimum": 43,
         "Median": 45,
         "HistoryCount": 100,
-        "HistoryUnits": 177364,
-        "LastSaleSeconds": 1797546213,
+        "HistoryUnits": 162664,
+        "LastSaleSeconds": 1797566954,
         "Sales": [
+          {
+            "Timestamp": 1797566954,
+            "Quantity": 600,
+            "PricePerUnit": 44
+          },
+          {
+            "Timestamp": 1797563971,
+            "Quantity": 3000,
+            "PricePerUnit": 42
+          },
+          {
+            "Timestamp": 1797555155,
+            "Quantity": 600,
+            "PricePerUnit": 44
+          },
+          {
+            "Timestamp": 1797555154,
+            "Quantity": 900,
+            "PricePerUnit": 44
+          },
+          {
+            "Timestamp": 1797555153,
+            "Quantity": 2000,
+            "PricePerUnit": 44
+          },
+          {
+            "Timestamp": 1797555152,
+            "Quantity": 3000,
+            "PricePerUnit": 43
+          },
           {
             "Timestamp": 1797546213,
             "Quantity": 3000,
@@ -557,46 +587,16 @@
             "Timestamp": 1797334426,
             "Quantity": 120,
             "PricePerUnit": 35
-          },
-          {
-            "Timestamp": 1797334423,
-            "Quantity": 2000,
-            "PricePerUnit": 34
-          },
-          {
-            "Timestamp": 1797334421,
-            "Quantity": 7000,
-            "PricePerUnit": 34
-          },
-          {
-            "Timestamp": 1797334397,
-            "Quantity": 800,
-            "PricePerUnit": 34
-          },
-          {
-            "Timestamp": 1797326960,
-            "Quantity": 7000,
-            "PricePerUnit": 41
-          },
-          {
-            "Timestamp": 1797326896,
-            "Quantity": 1000,
-            "PricePerUnit": 40
-          },
-          {
-            "Timestamp": 1797323639,
-            "Quantity": 7000,
-            "PricePerUnit": 41
           }
         ],
-        "WeightedSalePrice": 42.934186193365057170564488848,
-        "SaleReference": 44
+        "WeightedSalePrice": 43.667799881965278119313431368,
+        "SaleReference": 43
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 25337.714285714285714285714286,
+      "observedUnitsPerDay": 23237.714285714285714285714286,
       "issues": []
     },
     {
@@ -605,11 +605,11 @@
       "source": "https://universalis.app/market/9",
       "quote": {
         "Item": 9,
-        "UploadMs": 1797536946296,
-        "Minimum": 70,
-        "Median": 66.5,
-        "HistoryCount": 74,
-        "HistoryUnits": 95167,
+        "UploadMs": 1797559496196,
+        "Minimum": 67,
+        "Median": 67,
+        "HistoryCount": 72,
+        "HistoryUnits": 93667,
         "LastSaleSeconds": 1797510767,
         "Sales": [
           {
@@ -971,26 +971,16 @@
             "Timestamp": 1796984478,
             "Quantity": 1000,
             "PricePerUnit": 67
-          },
-          {
-            "Timestamp": 1796963271,
-            "Quantity": 500,
-            "PricePerUnit": 65
-          },
-          {
-            "Timestamp": 1796963270,
-            "Quantity": 1000,
-            "PricePerUnit": 65
           }
         ],
-        "WeightedSalePrice": 68.377693948532579570649489844,
-        "SaleReference": 66.5
+        "WeightedSalePrice": 68.431784940267116487129939039,
+        "SaleReference": 67
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 13595.285714285714285714285714,
+      "observedUnitsPerDay": 13381,
       "issues": []
     },
     {
@@ -999,13 +989,38 @@
       "source": "https://universalis.app/market/10",
       "quote": {
         "Item": 10,
-        "UploadMs": 1797529756695,
+        "UploadMs": 1797559513863,
         "Minimum": 41,
         "Median": 45,
         "HistoryCount": 100,
-        "HistoryUnits": 157175,
-        "LastSaleSeconds": 1797507852,
+        "HistoryUnits": 151376,
+        "LastSaleSeconds": 1797547618,
         "Sales": [
+          {
+            "Timestamp": 1797547618,
+            "Quantity": 800,
+            "PricePerUnit": 41
+          },
+          {
+            "Timestamp": 1797547617,
+            "Quantity": 800,
+            "PricePerUnit": 41
+          },
+          {
+            "Timestamp": 1797547614,
+            "Quantity": 2000,
+            "PricePerUnit": 41
+          },
+          {
+            "Timestamp": 1797547613,
+            "Quantity": 2000,
+            "PricePerUnit": 41
+          },
+          {
+            "Timestamp": 1797542595,
+            "Quantity": 3000,
+            "PricePerUnit": 40
+          },
           {
             "Timestamp": 1797507852,
             "Quantity": 900,
@@ -1480,41 +1495,16 @@
             "Timestamp": 1797172083,
             "Quantity": 1000,
             "PricePerUnit": 47
-          },
-          {
-            "Timestamp": 1797169243,
-            "Quantity": 3000,
-            "PricePerUnit": 46
-          },
-          {
-            "Timestamp": 1797157948,
-            "Quantity": 4999,
-            "PricePerUnit": 46
-          },
-          {
-            "Timestamp": 1797157946,
-            "Quantity": 5000,
-            "PricePerUnit": 46
-          },
-          {
-            "Timestamp": 1797156647,
-            "Quantity": 400,
-            "PricePerUnit": 45
-          },
-          {
-            "Timestamp": 1797127763,
-            "Quantity": 1000,
-            "PricePerUnit": 46
           }
         ],
-        "WeightedSalePrice": 44.808423731509463973278193097,
+        "WeightedSalePrice": 44.461539477856463375964485784,
         "SaleReference": 41
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 22453.571428571428571428571429,
+      "observedUnitsPerDay": 21625.142857142857142857142857,
       "issues": []
     },
     {
@@ -1523,11 +1513,11 @@
       "source": "https://universalis.app/market/11",
       "quote": {
         "Item": 11,
-        "UploadMs": 1797529753077,
-        "Minimum": 45,
+        "UploadMs": 1797559527887,
+        "Minimum": 44,
         "Median": 49,
-        "HistoryCount": 74,
-        "HistoryUnits": 162203,
+        "HistoryCount": 70,
+        "HistoryUnits": 156132,
         "LastSaleSeconds": 1797520799,
         "Sales": [
           {
@@ -1879,36 +1869,16 @@
             "Timestamp": 1796976100,
             "Quantity": 2000,
             "PricePerUnit": 58
-          },
-          {
-            "Timestamp": 1796959631,
-            "Quantity": 2000,
-            "PricePerUnit": 58
-          },
-          {
-            "Timestamp": 1796959630,
-            "Quantity": 3000,
-            "PricePerUnit": 57
-          },
-          {
-            "Timestamp": 1796954712,
-            "Quantity": 1000,
-            "PricePerUnit": 58
-          },
-          {
-            "Timestamp": 1796954710,
-            "Quantity": 71,
-            "PricePerUnit": 50
           }
         ],
-        "WeightedSalePrice": 48.752026781255587134639926512,
-        "SaleReference": 45
+        "WeightedSalePrice": 48.415283221889170701713934363,
+        "SaleReference": 44
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 23171.857142857142857142857143,
+      "observedUnitsPerDay": 22304.571428571428571428571429,
       "issues": []
     },
     {
@@ -1917,8 +1887,8 @@
       "source": "https://universalis.app/market/12",
       "quote": {
         "Item": 12,
-        "UploadMs": 1797544530340,
-        "Minimum": 45,
+        "UploadMs": 1797559539250,
+        "Minimum": 42,
         "Median": 49,
         "HistoryCount": 80,
         "HistoryUnits": 219434,
@@ -2326,7 +2296,7 @@
           }
         ],
         "WeightedSalePrice": 45.898630112015457950910068631,
-        "SaleReference": 45
+        "SaleReference": 42
       },
       "fresh": true,
       "missing": false,
@@ -2341,13 +2311,38 @@
       "source": "https://universalis.app/market/13",
       "quote": {
         "Item": 13,
-        "UploadMs": 1797546228814,
-        "Minimum": 41,
+        "UploadMs": 1797568891278,
+        "Minimum": 42,
         "Median": 44,
         "HistoryCount": 100,
-        "HistoryUnits": 199953,
-        "LastSaleSeconds": 1797519374,
+        "HistoryUnits": 202116,
+        "LastSaleSeconds": 1797566929,
         "Sales": [
+          {
+            "Timestamp": 1797566929,
+            "Quantity": 2000,
+            "PricePerUnit": 43
+          },
+          {
+            "Timestamp": 1797561440,
+            "Quantity": 100,
+            "PricePerUnit": 43
+          },
+          {
+            "Timestamp": 1797561439,
+            "Quantity": 100,
+            "PricePerUnit": 43
+          },
+          {
+            "Timestamp": 1797560150,
+            "Quantity": 2000,
+            "PricePerUnit": 42
+          },
+          {
+            "Timestamp": 1797547630,
+            "Quantity": 1766,
+            "PricePerUnit": 41
+          },
           {
             "Timestamp": 1797519374,
             "Quantity": 1000,
@@ -2375,7 +2370,7 @@
           },
           {
             "Timestamp": 1797504208,
-            "Quantity": 1000,
+            "Quantity": 900,
             "PricePerUnit": 44
           },
           {
@@ -2822,41 +2817,16 @@
             "Timestamp": 1797191897,
             "Quantity": 3000,
             "PricePerUnit": 45
-          },
-          {
-            "Timestamp": 1797178855,
-            "Quantity": 170,
-            "PricePerUnit": 45
-          },
-          {
-            "Timestamp": 1797178853,
-            "Quantity": 220,
-            "PricePerUnit": 45
-          },
-          {
-            "Timestamp": 1797178852,
-            "Quantity": 265,
-            "PricePerUnit": 45
-          },
-          {
-            "Timestamp": 1797178850,
-            "Quantity": 48,
-            "PricePerUnit": 44
-          },
-          {
-            "Timestamp": 1797178811,
-            "Quantity": 3000,
-            "PricePerUnit": 44
           }
         ],
-        "WeightedSalePrice": 45.35495841522757848094302161,
-        "SaleReference": 41
+        "WeightedSalePrice": 45.280329117932276514476835085,
+        "SaleReference": 42
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 28564.714285714285714285714286,
+      "observedUnitsPerDay": 28873.714285714285714285714286,
       "issues": []
     },
     {
@@ -5206,9 +5176,9 @@
         "Item": 12522,
         "UploadMs": 1797508523544,
         "Minimum": 950,
-        "Median": 305,
-        "HistoryCount": 33,
-        "HistoryUnits": 356,
+        "Median": 300,
+        "HistoryCount": 31,
+        "HistoryUnits": 302,
         "LastSaleSeconds": 1797496437,
         "Sales": [
           {
@@ -5365,26 +5335,16 @@
             "Timestamp": 1796983788,
             "Quantity": 1,
             "PricePerUnit": 400
-          },
-          {
-            "Timestamp": 1796959398,
-            "Quantity": 27,
-            "PricePerUnit": 450
-          },
-          {
-            "Timestamp": 1796959397,
-            "Quantity": 27,
-            "PricePerUnit": 450
           }
         ],
-        "WeightedSalePrice": 800.1123595505617977528089888,
-        "SaleReference": 305
+        "WeightedSalePrice": 862.7152317880794701986754967,
+        "SaleReference": 300
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 50.857142857142857142857142857,
+      "observedUnitsPerDay": 43.142857142857142857142857143,
       "issues": []
     },
     {
@@ -7935,9 +7895,9 @@
         "Item": 45987,
         "UploadMs": 1797555230313,
         "Minimum": 3199,
-        "Median": 1800,
-        "HistoryCount": 35,
-        "HistoryUnits": 928,
+        "Median": 1900,
+        "HistoryCount": 28,
+        "HistoryUnits": 728,
         "LastSaleSeconds": 1797460906,
         "Sales": [
           {
@@ -8079,51 +8039,16 @@
             "Timestamp": 1796984265,
             "Quantity": 8,
             "PricePerUnit": 2100
-          },
-          {
-            "Timestamp": 1796965860,
-            "Quantity": 49,
-            "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965859,
-            "Quantity": 50,
-            "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965858,
-            "Quantity": 50,
-            "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965857,
-            "Quantity": 20,
-            "PricePerUnit": 1700
-          },
-          {
-            "Timestamp": 1796965856,
-            "Quantity": 20,
-            "PricePerUnit": 1700
-          },
-          {
-            "Timestamp": 1796965855,
-            "Quantity": 1,
-            "PricePerUnit": 1600
-          },
-          {
-            "Timestamp": 1796965846,
-            "Quantity": 10,
-            "PricePerUnit": 1300
           }
         ],
-        "WeightedSalePrice": 1826.2823275862068965517241379,
-        "SaleReference": 1800
+        "WeightedSalePrice": 1846.1401098901098901098901099,
+        "SaleReference": 1900
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 132.57142857142857142857142857,
+      "observedUnitsPerDay": 104,
       "issues": []
     },
     {
@@ -8134,9 +8059,9 @@
         "Item": 45988,
         "UploadMs": 1797555190151,
         "Minimum": 2000,
-        "Median": 1900,
-        "HistoryCount": 80,
-        "HistoryUnits": 2240,
+        "Median": 1950,
+        "HistoryCount": 65,
+        "HistoryUnits": 1757,
         "LastSaleSeconds": 1797542664,
         "Sales": [
           {
@@ -8463,91 +8388,16 @@
             "Timestamp": 1797018822,
             "Quantity": 90,
             "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965887,
-            "Quantity": 20,
-            "PricePerUnit": 1902
-          },
-          {
-            "Timestamp": 1796965886,
-            "Quantity": 99,
-            "PricePerUnit": 1902
-          },
-          {
-            "Timestamp": 1796965885,
-            "Quantity": 1,
-            "PricePerUnit": 1850
-          },
-          {
-            "Timestamp": 1796965884,
-            "Quantity": 1,
-            "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965883,
-            "Quantity": 1,
-            "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965881,
-            "Quantity": 8,
-            "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965879,
-            "Quantity": 40,
-            "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965878,
-            "Quantity": 99,
-            "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965877,
-            "Quantity": 99,
-            "PricePerUnit": 1800
-          },
-          {
-            "Timestamp": 1796965876,
-            "Quantity": 5,
-            "PricePerUnit": 1700
-          },
-          {
-            "Timestamp": 1796965875,
-            "Quantity": 5,
-            "PricePerUnit": 1700
-          },
-          {
-            "Timestamp": 1796965874,
-            "Quantity": 5,
-            "PricePerUnit": 1700
-          },
-          {
-            "Timestamp": 1796965873,
-            "Quantity": 5,
-            "PricePerUnit": 1700
-          },
-          {
-            "Timestamp": 1796965872,
-            "Quantity": 5,
-            "PricePerUnit": 1700
-          },
-          {
-            "Timestamp": 1796965869,
-            "Quantity": 90,
-            "PricePerUnit": 1500
           }
         ],
-        "WeightedSalePrice": 1931.009375,
-        "SaleReference": 1900
+        "WeightedSalePrice": 1976.8770631758679567444507684,
+        "SaleReference": 1950
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 320,
+      "observedUnitsPerDay": 251,
       "issues": []
     },
     {
@@ -8738,9 +8588,9 @@
         "Item": 49224,
         "UploadMs": 1797508174382,
         "Minimum": 3400,
-        "Median": 4472.5,
-        "HistoryCount": 66,
-        "HistoryUnits": 1802,
+        "Median": 4450,
+        "HistoryCount": 65,
+        "HistoryUnits": 1792,
         "LastSaleSeconds": 1797496959,
         "Sales": [
           {
@@ -9067,21 +8917,16 @@
             "Timestamp": 1796978050,
             "Quantity": 20,
             "PricePerUnit": 4500
-          },
-          {
-            "Timestamp": 1796962353,
-            "Quantity": 10,
-            "PricePerUnit": 4600
           }
         ],
-        "WeightedSalePrice": 4219.7269700332963374028856826,
+        "WeightedSalePrice": 4217.6049107142857142857142857,
         "SaleReference": 3400
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 257.42857142857142857142857143,
+      "observedUnitsPerDay": 256,
       "issues": []
     },
     {
@@ -9090,13 +8935,68 @@
       "source": "https://universalis.app/market/49225",
       "quote": {
         "Item": 49225,
-        "UploadMs": 1797508188506,
-        "Minimum": 2000,
-        "Median": 4000,
-        "HistoryCount": 69,
-        "HistoryUnits": 1720,
-        "LastSaleSeconds": 1797496044,
+        "UploadMs": 1797572795994,
+        "Minimum": 2995,
+        "Median": 3650,
+        "HistoryCount": 80,
+        "HistoryUnits": 1986,
+        "LastSaleSeconds": 1797572660,
         "Sales": [
+          {
+            "Timestamp": 1797572660,
+            "Quantity": 3,
+            "PricePerUnit": 2000
+          },
+          {
+            "Timestamp": 1797572659,
+            "Quantity": 20,
+            "PricePerUnit": 2000
+          },
+          {
+            "Timestamp": 1797572658,
+            "Quantity": 20,
+            "PricePerUnit": 2000
+          },
+          {
+            "Timestamp": 1797572657,
+            "Quantity": 20,
+            "PricePerUnit": 1905
+          },
+          {
+            "Timestamp": 1797572656,
+            "Quantity": 20,
+            "PricePerUnit": 1900
+          },
+          {
+            "Timestamp": 1797572655,
+            "Quantity": 2,
+            "PricePerUnit": 1805
+          },
+          {
+            "Timestamp": 1797572654,
+            "Quantity": 10,
+            "PricePerUnit": 1800
+          },
+          {
+            "Timestamp": 1797572653,
+            "Quantity": 50,
+            "PricePerUnit": 1750
+          },
+          {
+            "Timestamp": 1797570461,
+            "Quantity": 50,
+            "PricePerUnit": 1750
+          },
+          {
+            "Timestamp": 1797553383,
+            "Quantity": 55,
+            "PricePerUnit": 1700
+          },
+          {
+            "Timestamp": 1797530482,
+            "Quantity": 16,
+            "PricePerUnit": 1550
+          },
           {
             "Timestamp": 1797496044,
             "Quantity": 20,
@@ -9443,14 +9343,14 @@
             "PricePerUnit": 4500
           }
         ],
-        "WeightedSalePrice": 3155.2534883720930232558139535,
-        "SaleReference": 2000
+        "WeightedSalePrice": 2972.8328298086606243705941591,
+        "SaleReference": 2995
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 245.71428571428571428571428571,
+      "observedUnitsPerDay": 283.71428571428571428571428571,
       "issues": []
     },
     {
@@ -9461,9 +9361,9 @@
         "Item": 49226,
         "UploadMs": 1797508202011,
         "Minimum": 3200,
-        "Median": 4300,
-        "HistoryCount": 64,
-        "HistoryUnits": 1663,
+        "Median": 4200,
+        "HistoryCount": 62,
+        "HistoryUnits": 1465,
         "LastSaleSeconds": 1797508132,
         "Sales": [
           {
@@ -9775,26 +9675,16 @@
             "Timestamp": 1796972655,
             "Quantity": 84,
             "PricePerUnit": 4444
-          },
-          {
-            "Timestamp": 1796960282,
-            "Quantity": 99,
-            "PricePerUnit": 4444
-          },
-          {
-            "Timestamp": 1796960279,
-            "Quantity": 99,
-            "PricePerUnit": 4444
           }
         ],
-        "WeightedSalePrice": 4045.6927239927841250751653638,
+        "WeightedSalePrice": 3991.8600682593856655290102389,
         "SaleReference": 3200
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 237.57142857142857142857142857,
+      "observedUnitsPerDay": 209.28571428571428571428571429,
       "issues": []
     },
     {
@@ -10237,11 +10127,11 @@
       "source": "https://universalis.app/market/49228",
       "quote": {
         "Item": 49228,
-        "UploadMs": 1797536067082,
-        "Minimum": 1350,
+        "UploadMs": 1797561424666,
+        "Minimum": 1300,
         "Median": 1200,
         "HistoryCount": 100,
-        "HistoryUnits": 5385,
+        "HistoryUnits": 5267,
         "LastSaleSeconds": 1797518347,
         "Sales": [
           {
@@ -10266,7 +10156,7 @@
           },
           {
             "Timestamp": 1797504949,
-            "Quantity": 20,
+            "Quantity": 10,
             "PricePerUnit": 1300
           },
           {
@@ -10276,7 +10166,7 @@
           },
           {
             "Timestamp": 1797504947,
-            "Quantity": 99,
+            "Quantity": 40,
             "PricePerUnit": 1300
           },
           {
@@ -10286,8 +10176,8 @@
           },
           {
             "Timestamp": 1797504945,
-            "Quantity": 99,
-            "PricePerUnit": 1300
+            "Quantity": 50,
+            "PricePerUnit": 1250
           },
           {
             "Timestamp": 1797504944,
@@ -10745,14 +10635,14 @@
             "PricePerUnit": 1300
           }
         ],
-        "WeightedSalePrice": 1208.2696378830083565459610028,
+        "WeightedSalePrice": 1205.739889880387317258401367,
         "SaleReference": 1200
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 769.28571428571428571428571429,
+      "observedUnitsPerDay": 752.42857142857142857142857143,
       "issues": []
     }
   ],
@@ -10845,7 +10735,7 @@
         "ReceiveCount": 2
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": 579.5,
+      "netRevenuePerCrop": 570,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
         "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
