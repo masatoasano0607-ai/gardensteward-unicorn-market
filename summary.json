@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "world": "Unicorn",
   "worldId": 30,
-  "startedAt": "2026-12-18T15:48:04.8623755\u002B00:00",
-  "fetchedAt": "2026-12-18T15:48:05.6448405\u002B00:00",
-  "fetchedAtJst": "2026-12-19T00:48:05.6448405\u002B09:00",
+  "startedAt": "2026-12-25T00:15:15.7710721\u002B00:00",
+  "fetchedAt": "2026-12-25T00:15:16.9278299\u002B00:00",
+  "fetchedAtJst": "2026-12-25T09:15:16.9278299\u002B09:00",
   "status": "fetched",
   "worldVerified": true,
   "feePercent": 5,
   "errors": [],
   "attempts": [
     {
-      "at": "2026-12-18T15:48:04.8936088\u002B00:00",
+      "at": "2026-12-25T00:15:15.8953206\u002B00:00",
       "attempt": 1,
       "items": [
         8,
@@ -81,20 +81,20 @@
       "source": "https://universalis.app/market/8",
       "quote": {
         "Item": 8,
-        "UploadMs": 1797597434484,
-        "Minimum": 44,
-        "Median": 44.5,
+        "UploadMs": 1798125538446,
+        "Minimum": 43,
+        "Median": 43,
         "HistoryCount": 100,
-        "HistoryUnits": 164909,
-        "LastSaleSeconds": 1797593779,
-        "WeightedSalePrice": 43.583922041853385806717644277,
-        "SaleReference": 44
+        "HistoryUnits": 176077,
+        "LastSaleSeconds": 1798124570,
+        "WeightedSalePrice": 42.314913361767862923607285449,
+        "SaleReference": 43
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 23558.428571428571428571428571,
+      "observedUnitsPerDay": 25153.857142857142857142857143,
       "issues": []
     },
     {
@@ -103,20 +103,20 @@
       "source": "https://universalis.app/market/9",
       "quote": {
         "Item": 9,
-        "UploadMs": 1797602031640,
-        "Minimum": 69,
-        "Median": 67,
-        "HistoryCount": 68,
-        "HistoryUnits": 89814,
-        "LastSaleSeconds": 1797601738,
-        "WeightedSalePrice": 68.881956042487808136816086579,
-        "SaleReference": 67
+        "UploadMs": 1798143577568,
+        "Minimum": 55,
+        "Median": 66,
+        "HistoryCount": 62,
+        "HistoryUnits": 88226,
+        "LastSaleSeconds": 1798089892,
+        "WeightedSalePrice": 64.933511663228526738149751774,
+        "SaleReference": 55
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 12830.571428571428571428571429,
+      "observedUnitsPerDay": 12603.714285714285714285714286,
       "issues": []
     },
     {
@@ -125,20 +125,20 @@
       "source": "https://universalis.app/market/10",
       "quote": {
         "Item": 10,
-        "UploadMs": 1797602048963,
-        "Minimum": 40,
-        "Median": 45,
+        "UploadMs": 1798143585309,
+        "Minimum": 52,
+        "Median": 46,
         "HistoryCount": 100,
-        "HistoryUnits": 147976,
-        "LastSaleSeconds": 1797597491,
-        "WeightedSalePrice": 43.599083635184083905498188895,
-        "SaleReference": 40
+        "HistoryUnits": 188964,
+        "LastSaleSeconds": 1798098784,
+        "WeightedSalePrice": 47.390862809847378336614381575,
+        "SaleReference": 46
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 21139.428571428571428571428571,
+      "observedUnitsPerDay": 26994.857142857142857142857143,
       "issues": []
     },
     {
@@ -147,21 +147,23 @@
       "source": "https://universalis.app/market/11",
       "quote": {
         "Item": 11,
-        "UploadMs": 1797602063144,
-        "Minimum": 41,
-        "Median": 49,
-        "HistoryCount": 66,
-        "HistoryUnits": 146823,
-        "LastSaleSeconds": 1797586540,
-        "WeightedSalePrice": 46.941494180067155690865872513,
-        "SaleReference": 41
+        "UploadMs": 1798041137132,
+        "Minimum": 40,
+        "Median": 45,
+        "HistoryCount": 54,
+        "HistoryUnits": 138553,
+        "LastSaleSeconds": 1798037128,
+        "WeightedSalePrice": 45.476164355878255974248121657,
+        "SaleReference": 40
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 20974.714285714285714285714286,
-      "issues": []
+      "observedUnitsPerDay": 19793.285714285714285714285714,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 12,
@@ -169,20 +171,20 @@
       "source": "https://universalis.app/market/12",
       "quote": {
         "Item": 12,
-        "UploadMs": 1797608156734,
-        "Minimum": 38,
-        "Median": 49,
-        "HistoryCount": 83,
-        "HistoryUnits": 220368,
-        "LastSaleSeconds": 1797606435,
-        "WeightedSalePrice": 45.057413054526973063239671822,
-        "SaleReference": 38
+        "UploadMs": 1798143590624,
+        "Minimum": 44,
+        "Median": 40,
+        "HistoryCount": 100,
+        "HistoryUnits": 220009,
+        "LastSaleSeconds": 1798098788,
+        "WeightedSalePrice": 38.550150221127317518828775186,
+        "SaleReference": 40
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 31481.142857142857142857142857,
+      "observedUnitsPerDay": 31429.857142857142857142857143,
       "issues": []
     },
     {
@@ -191,20 +193,20 @@
       "source": "https://universalis.app/market/13",
       "quote": {
         "Item": 13,
-        "UploadMs": 1797597440751,
-        "Minimum": 42,
+        "UploadMs": 1798100154782,
+        "Minimum": 49,
         "Median": 44,
         "HistoryCount": 100,
-        "HistoryUnits": 196990,
-        "LastSaleSeconds": 1797586999,
-        "WeightedSalePrice": 45.193745875425148484694654551,
-        "SaleReference": 42
+        "HistoryUnits": 182106,
+        "LastSaleSeconds": 1798098742,
+        "WeightedSalePrice": 45.471917454669258563693672916,
+        "SaleReference": 44
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 28141.428571428571428571428571,
+      "observedUnitsPerDay": 26015.142857142857142857142857,
       "issues": []
     },
     {
@@ -213,23 +215,21 @@
       "source": "https://universalis.app/market/16",
       "quote": {
         "Item": 16,
-        "UploadMs": 1797423778930,
-        "Minimum": 45,
-        "Median": 49,
-        "HistoryCount": 27,
-        "HistoryUnits": 60680,
-        "LastSaleSeconds": 1797423681,
-        "WeightedSalePrice": 44.601400791034937376400791035,
-        "SaleReference": 45
+        "UploadMs": 1798134540326,
+        "Minimum": 46,
+        "Median": 44,
+        "HistoryCount": 40,
+        "HistoryUnits": 116961,
+        "LastSaleSeconds": 1798123225,
+        "WeightedSalePrice": 42.164755773291952018194098888,
+        "SaleReference": 44
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 8668.571428571428571428571429,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "observedUnitsPerDay": 16708.714285714285714285714286,
+      "issues": []
     },
     {
       "id": 5113,
@@ -237,23 +237,21 @@
       "source": "https://universalis.app/market/5113",
       "quote": {
         "Item": 5113,
-        "UploadMs": 1797377786774,
-        "Minimum": 190,
-        "Median": 100,
-        "HistoryCount": 25,
-        "HistoryUnits": 2336,
-        "LastSaleSeconds": 1797350406,
-        "WeightedSalePrice": 110.91652397260273972602739726,
-        "SaleReference": 100
+        "UploadMs": 1798097934991,
+        "Minimum": 150,
+        "Median": 140,
+        "HistoryCount": 41,
+        "HistoryUnits": 3236,
+        "LastSaleSeconds": 1798090280,
+        "WeightedSalePrice": 140.9242892459826946847960445,
+        "SaleReference": 140
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 333.71428571428571428571428571,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "observedUnitsPerDay": 462.28571428571428571428571429,
+      "issues": []
     },
     {
       "id": 5116,
@@ -261,20 +259,20 @@
       "source": "https://universalis.app/market/5116",
       "quote": {
         "Item": 5116,
-        "UploadMs": 1797516739980,
-        "Minimum": 180,
-        "Median": 169,
-        "HistoryCount": 53,
-        "HistoryUnits": 4670,
-        "LastSaleSeconds": 1797511907,
-        "WeightedSalePrice": 158.42462526766595289079229122,
-        "SaleReference": 169
+        "UploadMs": 1798036078372,
+        "Minimum": 230,
+        "Median": 220,
+        "HistoryCount": 63,
+        "HistoryUnits": 5579,
+        "LastSaleSeconds": 1798031713,
+        "WeightedSalePrice": 184.5056461731493099121706399,
+        "SaleReference": 220
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 667.14285714285714285714285714,
+      "observedUnitsPerDay": 797,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -285,23 +283,21 @@
       "source": "https://universalis.app/market/5118",
       "quote": {
         "Item": 5118,
-        "UploadMs": 1797468831137,
-        "Minimum": 65,
-        "Median": 100,
-        "HistoryCount": 68,
-        "HistoryUnits": 4015,
-        "LastSaleSeconds": 1797422500,
-        "WeightedSalePrice": 97.67596513075965130759651308,
-        "SaleReference": 65
+        "UploadMs": 1798156448414,
+        "Minimum": 120,
+        "Median": 91,
+        "HistoryCount": 87,
+        "HistoryUnits": 5177,
+        "LastSaleSeconds": 1798113153,
+        "WeightedSalePrice": 89.38632412594166505698280858,
+        "SaleReference": 91
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 573.57142857142857142857142857,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "observedUnitsPerDay": 739.57142857142857142857142857,
+      "issues": []
     },
     {
       "id": 5121,
@@ -309,20 +305,20 @@
       "source": "https://universalis.app/market/5121",
       "quote": {
         "Item": 5121,
-        "UploadMs": 1797602087494,
-        "Minimum": 318,
-        "Median": 300,
-        "HistoryCount": 100,
-        "HistoryUnits": 7136,
-        "LastSaleSeconds": 1797597998,
-        "WeightedSalePrice": 306.86336883408071748878923767,
-        "SaleReference": 300
+        "UploadMs": 1798071586567,
+        "Minimum": 310,
+        "Median": 301,
+        "HistoryCount": 84,
+        "HistoryUnits": 4692,
+        "LastSaleSeconds": 1798070131,
+        "WeightedSalePrice": 315.54560954816709292412617221,
+        "SaleReference": 301
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 1019.4285714285714285714285714,
+      "observedUnitsPerDay": 670.28571428571428571428571429,
       "issues": []
     },
     {
@@ -331,23 +327,21 @@
       "source": "https://universalis.app/market/5346",
       "quote": {
         "Item": 5346,
-        "UploadMs": 1797227691155,
-        "Minimum": 150,
-        "Median": 150,
-        "HistoryCount": 16,
-        "HistoryUnits": 1312,
-        "LastSaleSeconds": 1797124050,
-        "WeightedSalePrice": 149.34451219512195121951219512,
-        "SaleReference": 150
+        "UploadMs": 1798075635681,
+        "Minimum": 130,
+        "Median": 140,
+        "HistoryCount": 19,
+        "HistoryUnits": 584,
+        "LastSaleSeconds": 1798022971,
+        "WeightedSalePrice": 130.54109589041095890410958904,
+        "SaleReference": 130
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 187.42857142857142857142857143,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "observedUnitsPerDay": 83.42857142857142857142857143,
+      "issues": []
     },
     {
       "id": 5347,
@@ -355,20 +349,20 @@
       "source": "https://universalis.app/market/5347",
       "quote": {
         "Item": 5347,
-        "UploadMs": 1797121835173,
-        "Minimum": 190,
-        "Median": 200,
-        "HistoryCount": 4,
-        "HistoryUnits": 31,
-        "LastSaleSeconds": 1797087993,
-        "WeightedSalePrice": 221.93548387096774193548387097,
-        "SaleReference": 190
+        "UploadMs": 1798025931821,
+        "Minimum": 189,
+        "Median": 300,
+        "HistoryCount": 21,
+        "HistoryUnits": 507,
+        "LastSaleSeconds": 1798025474,
+        "WeightedSalePrice": 340.86587771203155818540433925,
+        "SaleReference": 189
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 4.4285714285714285714285714286,
+      "observedUnitsPerDay": 72.428571428571428571428571429,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -379,23 +373,21 @@
       "source": "https://universalis.app/market/5386",
       "quote": {
         "Item": 5386,
-        "UploadMs": 1797141987874,
-        "Minimum": 199,
-        "Median": 37,
-        "HistoryCount": 7,
-        "HistoryUnits": 362,
-        "LastSaleSeconds": 1797129259,
-        "WeightedSalePrice": 41.16850828729281767955801105,
-        "SaleReference": 37
+        "UploadMs": 1798074045754,
+        "Minimum": 200,
+        "Median": 300,
+        "HistoryCount": 22,
+        "HistoryUnits": 417,
+        "LastSaleSeconds": 1798061382,
+        "WeightedSalePrice": 362.2470023980815347721822542,
+        "SaleReference": 200
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 51.714285714285714285714285714,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "observedUnitsPerDay": 59.571428571428571428571428571,
+      "issues": []
     },
     {
       "id": 6152,
@@ -428,20 +420,20 @@
       "source": "https://universalis.app/market/7041",
       "quote": {
         "Item": 7041,
-        "UploadMs": 1797519141769,
-        "Minimum": 2891,
-        "Median": 3470,
-        "HistoryCount": 7,
-        "HistoryUnits": 19,
-        "LastSaleSeconds": 1797256822,
-        "WeightedSalePrice": 3339.6315789473684210526315789,
-        "SaleReference": 2891
+        "UploadMs": 1797977773375,
+        "Minimum": 2591,
+        "Median": 2691,
+        "HistoryCount": 5,
+        "HistoryUnits": 12,
+        "LastSaleSeconds": 1797936297,
+        "WeightedSalePrice": 2694,
+        "SaleReference": 2591
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 2.7142857142857142857142857143,
+      "observedUnitsPerDay": 1.7142857142857142857142857143,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -452,23 +444,21 @@
       "source": "https://universalis.app/market/7588",
       "quote": {
         "Item": 7588,
-        "UploadMs": 1797339306343,
-        "Minimum": 100,
-        "Median": 80,
-        "HistoryCount": 19,
-        "HistoryUnits": 635,
-        "LastSaleSeconds": 1797227436,
-        "WeightedSalePrice": 78.258267716535433070866141732,
-        "SaleReference": 80
+        "UploadMs": 1798072498883,
+        "Minimum": 50,
+        "Median": 90,
+        "HistoryCount": 13,
+        "HistoryUnits": 448,
+        "LastSaleSeconds": 1797804353,
+        "WeightedSalePrice": 92.48660714285714285714285714,
+        "SaleReference": 50
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 90.71428571428571428571428571,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "observedUnitsPerDay": 64,
+      "issues": []
     },
     {
       "id": 8021,
@@ -476,23 +466,22 @@
       "source": "https://universalis.app/market/8021",
       "quote": {
         "Item": 8021,
-        "UploadMs": 1795300783612,
-        "Minimum": 1881,
-        "Median": null,
-        "HistoryCount": 0,
-        "HistoryUnits": 0,
-        "LastSaleSeconds": 0,
-        "WeightedSalePrice": null,
-        "SaleReference": null
+        "UploadMs": 1797652307631,
+        "Minimum": 980,
+        "Median": 961,
+        "HistoryCount": 4,
+        "HistoryUnits": 16,
+        "LastSaleSeconds": 1797650420,
+        "WeightedSalePrice": 960.9375,
+        "SaleReference": 961
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 0,
+      "observedUnitsPerDay": 2.2857142857142857142857142857,
       "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E",
-        "\u6709\u52B9\u306A\u8CA9\u58F2\u5C65\u6B74\u306A\u3057"
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
     },
     {
@@ -501,21 +490,23 @@
       "source": "https://universalis.app/market/8025",
       "quote": {
         "Item": 8025,
-        "UploadMs": 1797579422499,
-        "Minimum": 2241,
-        "Median": 2291,
+        "UploadMs": 1797871908282,
+        "Minimum": 2960,
+        "Median": 2241,
         "HistoryCount": 20,
-        "HistoryUnits": 72,
-        "LastSaleSeconds": 1797515116,
-        "WeightedSalePrice": 2277.8611111111111111111111111,
+        "HistoryUnits": 137,
+        "LastSaleSeconds": 1797868497,
+        "WeightedSalePrice": 2531.4598540145985401459854015,
         "SaleReference": 2241
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 10.285714285714285714285714286,
-      "issues": []
+      "observedUnitsPerDay": 19.571428571428571428571428571,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 8166,
@@ -523,20 +514,20 @@
       "source": "https://universalis.app/market/8166",
       "quote": {
         "Item": 8166,
-        "UploadMs": 1797244272602,
-        "Minimum": 140000,
-        "Median": 120000,
-        "HistoryCount": 18,
-        "HistoryUnits": 40,
-        "LastSaleSeconds": 1797233568,
-        "WeightedSalePrice": 121124.9,
-        "SaleReference": 120000
+        "UploadMs": 1797990247134,
+        "Minimum": 143000,
+        "Median": 140000,
+        "HistoryCount": 34,
+        "HistoryUnits": 50,
+        "LastSaleSeconds": 1797970448,
+        "WeightedSalePrice": 123136,
+        "SaleReference": 140000
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 5.7142857142857142857142857143,
+      "observedUnitsPerDay": 7.1428571428571428571428571429,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -547,23 +538,21 @@
       "source": "https://universalis.app/market/12520",
       "quote": {
         "Item": 12520,
-        "UploadMs": 1797434664319,
-        "Minimum": 350,
-        "Median": 250,
-        "HistoryCount": 22,
-        "HistoryUnits": 96,
-        "LastSaleSeconds": 1797429424,
-        "WeightedSalePrice": 277.91666666666666666666666667,
-        "SaleReference": 250
+        "UploadMs": 1798120693837,
+        "Minimum": 295,
+        "Median": 290,
+        "HistoryCount": 16,
+        "HistoryUnits": 130,
+        "LastSaleSeconds": 1798032242,
+        "WeightedSalePrice": 262.34615384615384615384615385,
+        "SaleReference": 290
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 13.714285714285714285714285714,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "observedUnitsPerDay": 18.571428571428571428571428571,
+      "issues": []
     },
     {
       "id": 12522,
@@ -571,23 +560,21 @@
       "source": "https://universalis.app/market/12522",
       "quote": {
         "Item": 12522,
-        "UploadMs": 1797508523544,
-        "Minimum": 950,
-        "Median": 300,
-        "HistoryCount": 29,
-        "HistoryUnits": 299,
-        "LastSaleSeconds": 1797496437,
-        "WeightedSalePrice": 868.6622073578595317725752508,
-        "SaleReference": 300
+        "UploadMs": 1798120679152,
+        "Minimum": 300,
+        "Median": 290,
+        "HistoryCount": 21,
+        "HistoryUnits": 31,
+        "LastSaleSeconds": 1798106027,
+        "WeightedSalePrice": 268.45161290322580645161290323,
+        "SaleReference": 290
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 42.714285714285714285714285714,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "observedUnitsPerDay": 4.4285714285714285714285714286,
+      "issues": []
     },
     {
       "id": 12524,
@@ -595,23 +582,21 @@
       "source": "https://universalis.app/market/12524",
       "quote": {
         "Item": 12524,
-        "UploadMs": 1797507477522,
-        "Minimum": 555,
-        "Median": 778,
-        "HistoryCount": 24,
-        "HistoryUnits": 450,
-        "LastSaleSeconds": 1797426955,
-        "WeightedSalePrice": 783.16666666666666666666666667,
-        "SaleReference": 555
+        "UploadMs": 1798110935287,
+        "Minimum": 800,
+        "Median": 638.5,
+        "HistoryCount": 32,
+        "HistoryUnits": 1823,
+        "LastSaleSeconds": 1798074493,
+        "WeightedSalePrice": 674.72956664838178826110806363,
+        "SaleReference": 638.5
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 64.285714285714285714285714286,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "observedUnitsPerDay": 260.42857142857142857142857143,
+      "issues": []
     },
     {
       "id": 12526,
@@ -619,23 +604,21 @@
       "source": "https://universalis.app/market/12526",
       "quote": {
         "Item": 12526,
-        "UploadMs": 1797508663905,
-        "Minimum": 500,
-        "Median": 900,
-        "HistoryCount": 23,
+        "UploadMs": 1798126293476,
+        "Minimum": 700,
+        "Median": 800,
+        "HistoryCount": 34,
         "HistoryUnits": 55,
-        "LastSaleSeconds": 1797496393,
-        "WeightedSalePrice": 906.7454545454545454545454545,
-        "SaleReference": 500
+        "LastSaleSeconds": 1798117712,
+        "WeightedSalePrice": 805.2727272727272727272727273,
+        "SaleReference": 700
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
       "observedUnitsPerDay": 7.8571428571428571428571428571,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
-      ]
+      "issues": []
     },
     {
       "id": 12534,
@@ -643,20 +626,20 @@
       "source": "https://universalis.app/market/12534",
       "quote": {
         "Item": 12534,
-        "UploadMs": 1797237563069,
-        "Minimum": 301,
-        "Median": 261,
-        "HistoryCount": 27,
-        "HistoryUnits": 2470,
-        "LastSaleSeconds": 1797227548,
-        "WeightedSalePrice": 252.89676113360323886639676113,
-        "SaleReference": 261
+        "UploadMs": 1798036067648,
+        "Minimum": 255,
+        "Median": 252,
+        "HistoryCount": 36,
+        "HistoryUnits": 2833,
+        "LastSaleSeconds": 1798032417,
+        "WeightedSalePrice": 250.8245675961877867984468761,
+        "SaleReference": 252
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 352.85714285714285714285714286,
+      "observedUnitsPerDay": 404.71428571428571428571428571,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -669,20 +652,21 @@
         "Item": 12535,
         "UploadMs": 1797227561409,
         "Minimum": 282,
-        "Median": 270,
-        "HistoryCount": 5,
-        "HistoryUnits": 206,
-        "LastSaleSeconds": 1797076755,
-        "WeightedSalePrice": 284.76213592233009708737864078,
-        "SaleReference": 270
+        "Median": null,
+        "HistoryCount": 0,
+        "HistoryUnits": 0,
+        "LastSaleSeconds": 0,
+        "WeightedSalePrice": null,
+        "SaleReference": null
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 29.428571428571428571428571429,
+      "observedUnitsPerDay": 0,
       "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E",
+        "\u6709\u52B9\u306A\u8CA9\u58F2\u5C65\u6B74\u306A\u3057"
       ]
     },
     {
@@ -691,21 +675,23 @@
       "source": "https://universalis.app/market/12539",
       "quote": {
         "Item": 12539,
-        "UploadMs": 1797527884962,
-        "Minimum": 150,
-        "Median": 150,
-        "HistoryCount": 39,
-        "HistoryUnits": 1181,
-        "LastSaleSeconds": 1797527758,
-        "WeightedSalePrice": 159.43183742591024555461473328,
-        "SaleReference": 150
+        "UploadMs": 1798036084715,
+        "Minimum": 202,
+        "Median": 195,
+        "HistoryCount": 35,
+        "HistoryUnits": 1632,
+        "LastSaleSeconds": 1797932982,
+        "WeightedSalePrice": 195.83394607843137254901960784,
+        "SaleReference": 195
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 168.71428571428571428571428571,
-      "issues": []
+      "observedUnitsPerDay": 233.14285714285714285714285714,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 12574,
@@ -713,23 +699,22 @@
       "source": "https://universalis.app/market/12574",
       "quote": {
         "Item": 12574,
-        "UploadMs": 1796990467764,
-        "Minimum": 6000,
-        "Median": null,
-        "HistoryCount": 0,
-        "HistoryUnits": 0,
-        "LastSaleSeconds": 0,
-        "WeightedSalePrice": null,
-        "SaleReference": null
+        "UploadMs": 1797792978183,
+        "Minimum": 6300,
+        "Median": 6402,
+        "HistoryCount": 3,
+        "HistoryUnits": 4,
+        "LastSaleSeconds": 1797707717,
+        "WeightedSalePrice": 6600.5,
+        "SaleReference": 6300
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 0,
+      "observedUnitsPerDay": 0.5714285714285714285714285714,
       "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E",
-        "\u6709\u52B9\u306A\u8CA9\u58F2\u5C65\u6B74\u306A\u3057"
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
     },
     {
@@ -738,23 +723,22 @@
       "source": "https://universalis.app/market/12599",
       "quote": {
         "Item": 12599,
-        "UploadMs": 1794834766961,
-        "Minimum": 222,
-        "Median": null,
-        "HistoryCount": 0,
-        "HistoryUnits": 0,
-        "LastSaleSeconds": 0,
-        "WeightedSalePrice": null,
-        "SaleReference": null
+        "UploadMs": 1797943521177,
+        "Minimum": 220,
+        "Median": 189.5,
+        "HistoryCount": 14,
+        "HistoryUnits": 316,
+        "LastSaleSeconds": 1797939924,
+        "WeightedSalePrice": 179.30063291139240506329113924,
+        "SaleReference": 189.5
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 0,
+      "observedUnitsPerDay": 45.142857142857142857142857143,
       "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E",
-        "\u6709\u52B9\u306A\u8CA9\u58F2\u5C65\u6B74\u306A\u3057"
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
     },
     {
@@ -765,20 +749,21 @@
         "Item": 12628,
         "UploadMs": 1797437343772,
         "Minimum": 300,
-        "Median": 412,
-        "HistoryCount": 18,
-        "HistoryUnits": 109,
-        "LastSaleSeconds": 1797333312,
-        "WeightedSalePrice": 392.60550458715596330275229358,
-        "SaleReference": 300
+        "Median": null,
+        "HistoryCount": 0,
+        "HistoryUnits": 0,
+        "LastSaleSeconds": 0,
+        "WeightedSalePrice": null,
+        "SaleReference": null
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 15.571428571428571428571428571,
+      "observedUnitsPerDay": 0,
       "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E",
+        "\u6709\u52B9\u306A\u8CA9\u58F2\u5C65\u6B74\u306A\u3057"
       ]
     },
     {
@@ -812,24 +797,21 @@
       "source": "https://universalis.app/market/15855",
       "quote": {
         "Item": 15855,
-        "UploadMs": 1796537474594,
-        "Minimum": 380,
-        "Median": null,
-        "HistoryCount": 0,
-        "HistoryUnits": 0,
-        "LastSaleSeconds": 0,
-        "WeightedSalePrice": null,
-        "SaleReference": null
+        "UploadMs": 1798153102207,
+        "Minimum": 372,
+        "Median": 362.5,
+        "HistoryCount": 2,
+        "HistoryUnits": 28,
+        "LastSaleSeconds": 1797767096,
+        "WeightedSalePrice": 350.89285714285714285714285714,
+        "SaleReference": 362.5
       },
-      "fresh": false,
+      "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 0,
-      "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E",
-        "\u6709\u52B9\u306A\u8CA9\u58F2\u5C65\u6B74\u306A\u3057"
-      ]
+      "observedUnitsPerDay": 4,
+      "issues": []
     },
     {
       "id": 15856,
@@ -837,23 +819,22 @@
       "source": "https://universalis.app/market/15856",
       "quote": {
         "Item": 15856,
-        "UploadMs": 1796544842134,
-        "Minimum": 380,
-        "Median": null,
-        "HistoryCount": 0,
-        "HistoryUnits": 0,
-        "LastSaleSeconds": 0,
-        "WeightedSalePrice": null,
-        "SaleReference": null
+        "UploadMs": 1797768475468,
+        "Minimum": 398,
+        "Median": 380,
+        "HistoryCount": 2,
+        "HistoryUnits": 198,
+        "LastSaleSeconds": 1797751697,
+        "WeightedSalePrice": 380,
+        "SaleReference": 380
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 0,
+      "observedUnitsPerDay": 28.285714285714285714285714286,
       "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E",
-        "\u6709\u52B9\u306A\u8CA9\u58F2\u5C65\u6B74\u306A\u3057"
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
     },
     {
@@ -862,20 +843,20 @@
       "source": "https://universalis.app/market/15857",
       "quote": {
         "Item": 15857,
-        "UploadMs": 1797555782463,
-        "Minimum": 1220,
-        "Median": 1200,
-        "HistoryCount": 9,
-        "HistoryUnits": 395,
-        "LastSaleSeconds": 1797519801,
-        "WeightedSalePrice": 1197.468354430379746835443038,
-        "SaleReference": 1200
+        "UploadMs": 1798153108367,
+        "Minimum": 1000,
+        "Median": 1000,
+        "HistoryCount": 7,
+        "HistoryUnits": 238,
+        "LastSaleSeconds": 1798034858,
+        "WeightedSalePrice": 999.4957983193277310924369748,
+        "SaleReference": 1000
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 56.428571428571428571428571429,
+      "observedUnitsPerDay": 34,
       "issues": []
     },
     {
@@ -884,20 +865,20 @@
       "source": "https://universalis.app/market/15858",
       "quote": {
         "Item": 15858,
-        "UploadMs": 1797164143338,
-        "Minimum": 980,
-        "Median": 974,
-        "HistoryCount": 12,
-        "HistoryUnits": 712,
-        "LastSaleSeconds": 1797153643,
-        "WeightedSalePrice": 964.6910112359550561797752809,
-        "SaleReference": 974
+        "UploadMs": 1797945071290,
+        "Minimum": 910,
+        "Median": 900,
+        "HistoryCount": 7,
+        "HistoryUnits": 432,
+        "LastSaleSeconds": 1797841404,
+        "WeightedSalePrice": 897.1527777777777777777777778,
+        "SaleReference": 900
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 101.71428571428571428571428571,
+      "observedUnitsPerDay": 61.714285714285714285714285714,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -933,20 +914,20 @@
       "source": "https://universalis.app/market/43985",
       "quote": {
         "Item": 43985,
-        "UploadMs": 1797358705500,
-        "Minimum": 190,
-        "Median": 195,
-        "HistoryCount": 34,
-        "HistoryUnits": 1182,
-        "LastSaleSeconds": 1797352924,
-        "WeightedSalePrice": 198.05668358714043993231810491,
-        "SaleReference": 190
+        "UploadMs": 1797750916795,
+        "Minimum": 290,
+        "Median": 275,
+        "HistoryCount": 16,
+        "HistoryUnits": 725,
+        "LastSaleSeconds": 1797647439,
+        "WeightedSalePrice": 313.57931034482758620689655172,
+        "SaleReference": 275
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 168.85714285714285714285714286,
+      "observedUnitsPerDay": 103.57142857142857142857142857,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -957,20 +938,20 @@
       "source": "https://universalis.app/market/44141",
       "quote": {
         "Item": 44141,
-        "UploadMs": 1797555240431,
-        "Minimum": 2400,
-        "Median": 2395,
-        "HistoryCount": 11,
-        "HistoryUnits": 63,
-        "LastSaleSeconds": 1797297213,
-        "WeightedSalePrice": 2415,
-        "SaleReference": 2395
+        "UploadMs": 1798072698585,
+        "Minimum": 1300,
+        "Median": 1999.5,
+        "HistoryCount": 6,
+        "HistoryUnits": 54,
+        "LastSaleSeconds": 1797923348,
+        "WeightedSalePrice": 2007.4259259259259259259259259,
+        "SaleReference": 1300
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 9,
+      "observedUnitsPerDay": 7.7142857142857142857142857143,
       "issues": []
     },
     {
@@ -979,21 +960,23 @@
       "source": "https://universalis.app/market/44142",
       "quote": {
         "Item": 44142,
-        "UploadMs": 1797556773986,
-        "Minimum": 387,
-        "Median": 420,
+        "UploadMs": 1797811735302,
+        "Minimum": 340,
+        "Median": 414,
         "HistoryCount": 2,
-        "HistoryUnits": 16,
-        "LastSaleSeconds": 1797504670,
-        "WeightedSalePrice": 425,
-        "SaleReference": 387
+        "HistoryUnits": 25,
+        "LastSaleSeconds": 1797647758,
+        "WeightedSalePrice": 407.2,
+        "SaleReference": 340
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 2.2857142857142857142857142857,
-      "issues": []
+      "observedUnitsPerDay": 3.5714285714285714285714285714,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 44143,
@@ -1001,21 +984,23 @@
       "source": "https://universalis.app/market/44143",
       "quote": {
         "Item": 44143,
-        "UploadMs": 1797555107899,
-        "Minimum": 489,
-        "Median": 602,
-        "HistoryCount": 7,
-        "HistoryUnits": 26,
-        "LastSaleSeconds": 1797101848,
-        "WeightedSalePrice": 392.38461538461538461538461538,
-        "SaleReference": 489
+        "UploadMs": 1797811510919,
+        "Minimum": 470,
+        "Median": 494,
+        "HistoryCount": 6,
+        "HistoryUnits": 10,
+        "LastSaleSeconds": 1797677508,
+        "WeightedSalePrice": 512.4,
+        "SaleReference": 470
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 3.7142857142857142857142857143,
-      "issues": []
+      "observedUnitsPerDay": 1.4285714285714285714285714286,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 44144,
@@ -1023,21 +1008,23 @@
       "source": "https://universalis.app/market/44144",
       "quote": {
         "Item": 44144,
-        "UploadMs": 1797555180138,
-        "Minimum": 602,
-        "Median": 400,
-        "HistoryCount": 8,
-        "HistoryUnits": 142,
-        "LastSaleSeconds": 1797514268,
-        "WeightedSalePrice": 484.05633802816901408450704225,
-        "SaleReference": 400
+        "UploadMs": 1797820742014,
+        "Minimum": 430,
+        "Median": 430,
+        "HistoryCount": 3,
+        "HistoryUnits": 101,
+        "LastSaleSeconds": 1797815871,
+        "WeightedSalePrice": 427.72277227722772277227722772,
+        "SaleReference": 430
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 20.285714285714285714285714286,
-      "issues": []
+      "observedUnitsPerDay": 14.428571428571428571428571429,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 44145,
@@ -1045,21 +1032,23 @@
       "source": "https://universalis.app/market/44145",
       "quote": {
         "Item": 44145,
-        "UploadMs": 1797555235563,
-        "Minimum": 450,
-        "Median": 220,
-        "HistoryCount": 13,
-        "HistoryUnits": 268,
-        "LastSaleSeconds": 1797422071,
-        "WeightedSalePrice": 201.07462686567164179104477612,
-        "SaleReference": 220
+        "UploadMs": 1797896589759,
+        "Minimum": 305,
+        "Median": 450,
+        "HistoryCount": 6,
+        "HistoryUnits": 48,
+        "LastSaleSeconds": 1797774972,
+        "WeightedSalePrice": 217.64583333333333333333333333,
+        "SaleReference": 305
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 38.285714285714285714285714286,
-      "issues": []
+      "observedUnitsPerDay": 6.8571428571428571428571428571,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 44146,
@@ -1092,20 +1081,20 @@
       "source": "https://universalis.app/market/45984",
       "quote": {
         "Item": 45984,
-        "UploadMs": 1797603100819,
-        "Minimum": 2000,
-        "Median": 1999,
-        "HistoryCount": 67,
-        "HistoryUnits": 2060,
-        "LastSaleSeconds": 1797528112,
-        "WeightedSalePrice": 2001.9582524271844660194174757,
-        "SaleReference": 1999
+        "UploadMs": 1798101828641,
+        "Minimum": 2200,
+        "Median": 2199,
+        "HistoryCount": 54,
+        "HistoryUnits": 811,
+        "LastSaleSeconds": 1798101724,
+        "WeightedSalePrice": 2319.3773119605425400739827374,
+        "SaleReference": 2199
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 294.28571428571428571428571429,
+      "observedUnitsPerDay": 115.85714285714285714285714286,
       "issues": []
     },
     {
@@ -1114,20 +1103,20 @@
       "source": "https://universalis.app/market/45985",
       "quote": {
         "Item": 45985,
-        "UploadMs": 1797555319276,
-        "Minimum": 1799,
-        "Median": 1849,
-        "HistoryCount": 75,
-        "HistoryUnits": 3501,
-        "LastSaleSeconds": 1797530607,
-        "WeightedSalePrice": 1827.3350471293916023993144816,
+        "UploadMs": 1798104655243,
+        "Minimum": 1800,
+        "Median": 1799,
+        "HistoryCount": 88,
+        "HistoryUnits": 2150,
+        "LastSaleSeconds": 1798101761,
+        "WeightedSalePrice": 1795.7358139534883720930232558,
         "SaleReference": 1799
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 500.14285714285714285714285714,
+      "observedUnitsPerDay": 307.14285714285714285714285714,
       "issues": []
     },
     {
@@ -1136,20 +1125,20 @@
       "source": "https://universalis.app/market/45986",
       "quote": {
         "Item": 45986,
-        "UploadMs": 1797603122666,
-        "Minimum": 1690,
-        "Median": 1380,
-        "HistoryCount": 3,
-        "HistoryUnits": 22,
-        "LastSaleSeconds": 1797603019,
-        "WeightedSalePrice": 2667.2727272727272727272727273,
-        "SaleReference": 1380
+        "UploadMs": 1798124879560,
+        "Minimum": 1900,
+        "Median": 1750,
+        "HistoryCount": 45,
+        "HistoryUnits": 559,
+        "LastSaleSeconds": 1798002736,
+        "WeightedSalePrice": 1717.7119856887298747763864043,
+        "SaleReference": 1750
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 3.1428571428571428571428571429,
+      "observedUnitsPerDay": 79.85714285714285714285714286,
       "issues": []
     },
     {
@@ -1158,21 +1147,23 @@
       "source": "https://universalis.app/market/45987",
       "quote": {
         "Item": 45987,
-        "UploadMs": 1797555230313,
-        "Minimum": 3199,
-        "Median": 1850,
-        "HistoryCount": 26,
-        "HistoryUnits": 710,
-        "LastSaleSeconds": 1797460906,
-        "WeightedSalePrice": 1841.1126760563380281690140845,
-        "SaleReference": 1850
+        "UploadMs": 1798046631365,
+        "Minimum": 2400,
+        "Median": 1945,
+        "HistoryCount": 24,
+        "HistoryUnits": 408,
+        "LastSaleSeconds": 1798015368,
+        "WeightedSalePrice": 1933.6960784313725490196078431,
+        "SaleReference": 1945
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 101.42857142857142857142857143,
-      "issues": []
+      "observedUnitsPerDay": 58.285714285714285714285714286,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 45988,
@@ -1180,20 +1171,20 @@
       "source": "https://universalis.app/market/45988",
       "quote": {
         "Item": 45988,
-        "UploadMs": 1797603053377,
-        "Minimum": 2000,
-        "Median": 1900,
-        "HistoryCount": 72,
-        "HistoryUnits": 1906,
-        "LastSaleSeconds": 1797555189,
-        "WeightedSalePrice": 1970.867261280167890870933893,
-        "SaleReference": 1900
+        "UploadMs": 1798119376073,
+        "Minimum": 1700,
+        "Median": 1850,
+        "HistoryCount": 77,
+        "HistoryUnits": 2077,
+        "LastSaleSeconds": 1798098752,
+        "WeightedSalePrice": 1848.4337987481945113143957631,
+        "SaleReference": 1700
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 272.28571428571428571428571429,
+      "observedUnitsPerDay": 296.71428571428571428571428571,
       "issues": []
     },
     {
@@ -1204,20 +1195,21 @@
         "Item": 45989,
         "UploadMs": 1797326091161,
         "Minimum": 90,
-        "Median": 26,
-        "HistoryCount": 7,
-        "HistoryUnits": 387,
-        "LastSaleSeconds": 1797122936,
-        "WeightedSalePrice": 27.713178294573643410852713178,
-        "SaleReference": 26
+        "Median": null,
+        "HistoryCount": 0,
+        "HistoryUnits": 0,
+        "LastSaleSeconds": 0,
+        "WeightedSalePrice": null,
+        "SaleReference": null
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 55.285714285714285714285714286,
+      "observedUnitsPerDay": 0,
       "issues": [
-        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E",
+        "\u6709\u52B9\u306A\u8CA9\u58F2\u5C65\u6B74\u306A\u3057"
       ]
     },
     {
@@ -1226,21 +1218,23 @@
       "source": "https://universalis.app/market/49223",
       "quote": {
         "Item": 49223,
-        "UploadMs": 1797602919740,
-        "Minimum": 605,
-        "Median": 2600,
-        "HistoryCount": 5,
-        "HistoryUnits": 62,
-        "LastSaleSeconds": 1797497525,
-        "WeightedSalePrice": 1893.7096774193548387096774194,
-        "SaleReference": 605
+        "UploadMs": 1798047089104,
+        "Minimum": 400,
+        "Median": 500,
+        "HistoryCount": 25,
+        "HistoryUnits": 409,
+        "LastSaleSeconds": 1798034975,
+        "WeightedSalePrice": 317.83618581907090464547677262,
+        "SaleReference": 400
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 8.857142857142857142857142857,
-      "issues": []
+      "observedUnitsPerDay": 58.428571428571428571428571429,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 49224,
@@ -1248,21 +1242,23 @@
       "source": "https://universalis.app/market/49224",
       "quote": {
         "Item": 49224,
-        "UploadMs": 1797602939773,
-        "Minimum": 2785,
-        "Median": 4200,
-        "HistoryCount": 59,
-        "HistoryUnits": 1461,
-        "LastSaleSeconds": 1797602765,
-        "WeightedSalePrice": 4022.3600273785078713210130048,
-        "SaleReference": 2785
+        "UploadMs": 1797988804532,
+        "Minimum": 1500,
+        "Median": 1945,
+        "HistoryCount": 40,
+        "HistoryUnits": 1046,
+        "LastSaleSeconds": 1797962938,
+        "WeightedSalePrice": 1973.0879541108986615678776291,
+        "SaleReference": 1500
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 208.71428571428571428571428571,
-      "issues": []
+      "observedUnitsPerDay": 149.42857142857142857142857143,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 49225,
@@ -1270,21 +1266,23 @@
       "source": "https://universalis.app/market/49225",
       "quote": {
         "Item": 49225,
-        "UploadMs": 1797602946162,
-        "Minimum": 2200,
-        "Median": 2995,
-        "HistoryCount": 71,
-        "HistoryUnits": 1803,
-        "LastSaleSeconds": 1797601186,
-        "WeightedSalePrice": 2708.4836383804769828064337216,
-        "SaleReference": 2200
+        "UploadMs": 1798047063549,
+        "Minimum": 1650,
+        "Median": 1500,
+        "HistoryCount": 80,
+        "HistoryUnits": 1975,
+        "LastSaleSeconds": 1798034776,
+        "WeightedSalePrice": 1547.6830379746835443037974684,
+        "SaleReference": 1500
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 257.57142857142857142857142857,
-      "issues": []
+      "observedUnitsPerDay": 282.14285714285714285714285714,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 49226,
@@ -1292,21 +1290,23 @@
       "source": "https://universalis.app/market/49226",
       "quote": {
         "Item": 49226,
-        "UploadMs": 1797589748579,
-        "Minimum": 2500,
-        "Median": 3950,
-        "HistoryCount": 52,
-        "HistoryUnits": 1265,
-        "LastSaleSeconds": 1797508238,
-        "WeightedSalePrice": 3823.3747035573122529644268775,
-        "SaleReference": 2500
+        "UploadMs": 1798047028088,
+        "Minimum": 1200,
+        "Median": 1100,
+        "HistoryCount": 49,
+        "HistoryUnits": 925,
+        "LastSaleSeconds": 1798034796,
+        "WeightedSalePrice": 1115.9902702702702702702702703,
+        "SaleReference": 1100
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 180.71428571428571428571428571,
-      "issues": []
+      "observedUnitsPerDay": 132.14285714285714285714285714,
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 49227,
@@ -1314,20 +1314,20 @@
       "source": "https://universalis.app/market/49227",
       "quote": {
         "Item": 49227,
-        "UploadMs": 1797602957237,
-        "Minimum": 2187,
-        "Median": 3890,
-        "HistoryCount": 73,
-        "HistoryUnits": 1851,
-        "LastSaleSeconds": 1797598437,
-        "WeightedSalePrice": 3697.985413290113452188006483,
-        "SaleReference": 2187
+        "UploadMs": 1798132555789,
+        "Minimum": 2200,
+        "Median": 1700,
+        "HistoryCount": 100,
+        "HistoryUnits": 2974,
+        "LastSaleSeconds": 1798046963,
+        "WeightedSalePrice": 1721.362138533960995292535306,
+        "SaleReference": 1700
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 264.42857142857142857142857143,
+      "observedUnitsPerDay": 424.85714285714285714285714286,
       "issues": []
     },
     {
@@ -1336,20 +1336,20 @@
       "source": "https://universalis.app/market/49228",
       "quote": {
         "Item": 49228,
-        "UploadMs": 1797605587498,
-        "Minimum": 1600,
-        "Median": 1250,
+        "UploadMs": 1798111082565,
+        "Minimum": 1445,
+        "Median": 1400,
         "HistoryCount": 100,
-        "HistoryUnits": 5193,
-        "LastSaleSeconds": 1797602304,
-        "WeightedSalePrice": 1247.5197381089928750240708646,
-        "SaleReference": 1250
+        "HistoryUnits": 5048,
+        "LastSaleSeconds": 1798100892,
+        "WeightedSalePrice": 1405.0841917591125198098256735,
+        "SaleReference": 1400
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 741.85714285714285714285714286,
+      "observedUnitsPerDay": 721.14285714285714285714285714,
       "issues": []
     }
   ],
@@ -1378,10 +1378,9 @@
         "ReceiveCount": 1
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": 1140,
+      "netRevenuePerCrop": 950,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1410,10 +1409,9 @@
         "ReceiveCount": 1
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": null,
+      "netRevenuePerCrop": 665,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1442,10 +1440,9 @@
         "ReceiveCount": 2
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": null,
+      "netRevenuePerCrop": 551,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1477,7 +1474,6 @@
       "netRevenuePerCrop": null,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1506,10 +1502,9 @@
         "ReceiveCount": 3
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": null,
+      "netRevenuePerCrop": 1819.725,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1538,10 +1533,9 @@
         "ReceiveCount": 4
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": null,
+      "netRevenuePerCrop": 1102,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1573,7 +1567,6 @@
       "netRevenuePerCrop": null,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1605,7 +1598,6 @@
       "netRevenuePerCrop": null,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1637,7 +1629,6 @@
       "netRevenuePerCrop": null,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1666,10 +1657,9 @@
         "ReceiveCount": 4
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": 570,
+      "netRevenuePerCrop": null,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1701,7 +1691,6 @@
       "netRevenuePerCrop": null,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1733,7 +1722,6 @@
       "netRevenuePerCrop": null,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
-        "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
         "\u65B0\u9BAE\u306A\u571F\u4FA1\u683C"
       ],
       "note": "1\u5DE1\u306E\u8A66\u7B97\u3002\u53CE\u7A6B\u6570\u672A\u8A2D\u5B9A\u30FB\u4FA1\u683C\u6B20\u640D\u30FB\u53E4\u3044\u76F8\u5834\u3067\u306F\u5229\u76CA\u306F\u4E0D\u660E\u3002\u4EA4\u63DB\u6BD4\u7387\u306F\u65E2\u5B58GardenSteward\u8A2D\u5B9A\u7531\u6765\u3002\u624B\u5165\u308C\u983B\u5EA6\u306F\u672A\u78BA\u8A8D\u3002"
@@ -1794,7 +1782,7 @@
         "ReceiveCount": 3
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": null,
+      "netRevenuePerCrop": 259.35,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
         "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
@@ -1826,7 +1814,7 @@
         "ReceiveCount": 3
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": 855,
+      "netRevenuePerCrop": 857.85,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
         "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
@@ -1922,7 +1910,7 @@
         "ReceiveCount": 8
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": null,
+      "netRevenuePerCrop": 1064,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
         "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
@@ -1954,7 +1942,7 @@
         "ReceiveCount": 1
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": 2128.95,
+      "netRevenuePerCrop": null,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
         "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
@@ -2082,7 +2070,7 @@
         "ReceiveCount": 3
       },
       "profitPerCycle": null,
-      "netRevenuePerCrop": null,
+      "netRevenuePerCrop": 142.5,
       "missingInputs": [
         "\u683D\u57F9\u6642\u9593",
         "\u65B0\u9BAE\u306A\u7A2E\u4FA1\u683C",
@@ -2140,38 +2128,39 @@
   "quality": {
     "requested": 55,
     "received": 55,
-    "freshItems": 26,
+    "freshItems": 25,
     "missingItems": [],
     "staleItems": [
-      16,
-      5113,
+      11,
       5116,
-      5118,
-      5346,
       5347,
-      5386,
       6152,
       7041,
-      7588,
       8021,
+      8025,
       8166,
-      12520,
-      12522,
-      12524,
-      12526,
       12534,
       12535,
+      12539,
       12574,
       12599,
       12628,
       12901,
-      15855,
       15856,
       15858,
       16026,
       43985,
+      44142,
+      44143,
+      44144,
+      44145,
       44146,
-      45989
+      45987,
+      45989,
+      49223,
+      49224,
+      49225,
+      49226
     ],
     "gardenProfitAvailable": 0,
     "retainerProfitAvailable": 0
