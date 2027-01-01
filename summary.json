@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "world": "Unicorn",
   "worldId": 30,
-  "startedAt": "2027-01-01T01:24:46.5082481\u002B00:00",
-  "fetchedAt": "2027-01-01T01:24:47.522259\u002B00:00",
-  "fetchedAtJst": "2027-01-01T10:24:47.522259\u002B09:00",
+  "startedAt": "2027-01-01T03:06:37.8987494\u002B00:00",
+  "fetchedAt": "2027-01-01T03:06:39.3714224\u002B00:00",
+  "fetchedAtJst": "2027-01-01T12:06:39.3714224\u002B09:00",
   "status": "fetched",
   "worldVerified": true,
   "feePercent": 5,
   "errors": [],
   "attempts": [
     {
-      "at": "2027-01-01T01:24:46.7087292\u002B00:00",
+      "at": "2027-01-01T03:06:38.0406968\u002B00:00",
       "attempt": 1,
       "items": [
         8,
@@ -103,20 +103,20 @@
       "source": "https://universalis.app/market/9",
       "quote": {
         "Item": 9,
-        "UploadMs": 1798741234376,
-        "Minimum": 59,
-        "Median": 48,
-        "HistoryCount": 92,
-        "HistoryUnits": 116274,
-        "LastSaleSeconds": 1798728771,
-        "WeightedSalePrice": 48.040077747389786194678087965,
-        "SaleReference": 48
+        "UploadMs": 1798768559212,
+        "Minimum": 68,
+        "Median": 49,
+        "HistoryCount": 100,
+        "HistoryUnits": 137343,
+        "LastSaleSeconds": 1798767545,
+        "WeightedSalePrice": 50.990374463933363913705103282,
+        "SaleReference": 49
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 16610.571428571428571428571429,
+      "observedUnitsPerDay": 19620.428571428571428571428571,
       "issues": []
     },
     {
@@ -237,18 +237,18 @@
         "Item": 5113,
         "UploadMs": 1798577479806,
         "Minimum": 200,
-        "Median": 150.5,
-        "HistoryCount": 54,
-        "HistoryUnits": 3625,
+        "Median": 151,
+        "HistoryCount": 53,
+        "HistoryUnits": 3526,
         "LastSaleSeconds": 1798547710,
-        "WeightedSalePrice": 166.94289655172413793103448276,
-        "SaleReference": 150.5
+        "WeightedSalePrice": 168.8224617129892229154849688,
+        "SaleReference": 151
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 517.85714285714285714285714286,
+      "observedUnitsPerDay": 503.71428571428571428571428571,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -261,18 +261,18 @@
         "Item": 5116,
         "UploadMs": 1798600415460,
         "Minimum": 150,
-        "Median": 159,
-        "HistoryCount": 55,
-        "HistoryUnits": 4603,
+        "Median": 157,
+        "HistoryCount": 54,
+        "HistoryUnits": 4504,
         "LastSaleSeconds": 1798593529,
-        "WeightedSalePrice": 150.39387356072126873777970889,
+        "WeightedSalePrice": 149.7650976909413854351687389,
         "SaleReference": 150
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 657.57142857142857142857142857,
+      "observedUnitsPerDay": 643.42857142857142857142857143,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -330,17 +330,17 @@
         "UploadMs": 1798430855495,
         "Minimum": 245,
         "Median": 150,
-        "HistoryCount": 23,
-        "HistoryUnits": 1192,
+        "HistoryCount": 21,
+        "HistoryUnits": 1168,
         "LastSaleSeconds": 1798377619,
-        "WeightedSalePrice": 162.86073825503355704697986577,
+        "WeightedSalePrice": 162.26883561643835616438356164,
         "SaleReference": 150
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 170.28571428571428571428571429,
+      "observedUnitsPerDay": 166.85714285714285714285714286,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -375,18 +375,18 @@
         "Item": 5386,
         "UploadMs": 1798555060854,
         "Minimum": 200,
-        "Median": 199.5,
-        "HistoryCount": 8,
-        "HistoryUnits": 197,
+        "Median": 200,
+        "HistoryCount": 7,
+        "HistoryUnits": 190,
         "LastSaleSeconds": 1798361009,
-        "WeightedSalePrice": 196.30964467005076142131979695,
-        "SaleReference": 199.5
+        "WeightedSalePrice": 196.21052631578947368421052632,
+        "SaleReference": 200
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 28.142857142857142857142857143,
+      "observedUnitsPerDay": 27.142857142857142857142857143,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -759,18 +759,18 @@
         "Item": 12628,
         "UploadMs": 1798654631779,
         "Minimum": 351,
-        "Median": 245,
-        "HistoryCount": 40,
-        "HistoryUnits": 302,
+        "Median": 202,
+        "HistoryCount": 37,
+        "HistoryUnits": 288,
         "LastSaleSeconds": 1798611685,
-        "WeightedSalePrice": 247.01986754966887417218543046,
-        "SaleReference": 245
+        "WeightedSalePrice": 238.54166666666666666666666667,
+        "SaleReference": 202
       },
       "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 43.142857142857142857142857143,
+      "observedUnitsPerDay": 41.142857142857142857142857143,
       "issues": [
         "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
       ]
@@ -959,12 +959,14 @@
         "WeightedSalePrice": 2125.012195121951219512195122,
         "SaleReference": 2104
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
       "observedUnitsPerDay": 23.428571428571428571428571429,
-      "issues": []
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 44142,
@@ -981,12 +983,14 @@
         "WeightedSalePrice": 353.92307692307692307692307692,
         "SaleReference": 394
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
       "observedUnitsPerDay": 14.857142857142857142857142857,
-      "issues": []
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 44143,
@@ -1003,12 +1007,14 @@
         "WeightedSalePrice": 423.77083333333333333333333333,
         "SaleReference": 400
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
       "observedUnitsPerDay": 6.8571428571428571428571428571,
-      "issues": []
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 44144,
@@ -1025,12 +1031,14 @@
         "WeightedSalePrice": 581.21917808219178082191780822,
         "SaleReference": 600
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
       "observedUnitsPerDay": 10.428571428571428571428571429,
-      "issues": []
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 44145,
@@ -1047,12 +1055,14 @@
         "WeightedSalePrice": 349.26666666666666666666666667,
         "SaleReference": 322
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
       "observedUnitsPerDay": 2.1428571428571428571428571429,
-      "issues": []
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 44146,
@@ -1116,12 +1126,14 @@
         "WeightedSalePrice": 1862.87890625,
         "SaleReference": 1899
       },
-      "fresh": true,
+      "fresh": false,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
       "observedUnitsPerDay": 512,
-      "issues": []
+      "issues": [
+        "\u6295\u7A3F\u304C\u53E4\u3044\u3001\u672A\u6765\u65E5\u6642\u3001\u307E\u305F\u306F\u65E5\u6642\u4E0D\u660E"
+      ]
     },
     {
       "id": 45986,
@@ -1129,20 +1141,20 @@
       "source": "https://universalis.app/market/45986",
       "quote": {
         "Item": 45986,
-        "UploadMs": 1798704544786,
-        "Minimum": 1780,
-        "Median": 1200,
-        "HistoryCount": 23,
-        "HistoryUnits": 569,
-        "LastSaleSeconds": 1798658011,
-        "WeightedSalePrice": 1465.7029876977152899824253076,
-        "SaleReference": 1200
+        "UploadMs": 1798772530033,
+        "Minimum": 1590,
+        "Median": 1202,
+        "HistoryCount": 25,
+        "HistoryUnits": 579,
+        "LastSaleSeconds": 1798704544,
+        "WeightedSalePrice": 1474.4093264248704663212435233,
+        "SaleReference": 1202
       },
       "fresh": true,
       "missing": false,
       "historyScope": "NQ / \u904E\u53BB7\u65E5\u4EE5\u5185\u306E\u6700\u5927100\u4EF6\u3002\u5168\u8CA9\u58F2\u91CF\u3067\u306F\u306A\u304F\u53D6\u5F97\u3067\u304D\u305F\u6A19\u672C",
       "historyPossiblyTruncated": true,
-      "observedUnitsPerDay": 81.28571428571428571428571429,
+      "observedUnitsPerDay": 82.71428571428571428571428571,
       "issues": []
     },
     {
@@ -2140,7 +2152,7 @@
   "quality": {
     "requested": 55,
     "received": 55,
-    "freshItems": 26,
+    "freshItems": 20,
     "missingItems": [],
     "staleItems": [
       5113,
@@ -2167,7 +2179,13 @@
       15857,
       16026,
       43985,
+      44141,
+      44142,
+      44143,
+      44144,
+      44145,
       44146,
+      45985,
       45989,
       49225,
       49226,
